@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="16dp"
+    app:cardCornerRadius="16dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/scholarshipRank"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/rank_background"
+            android:paddingStart="8dp"
+            android:paddingTop="4dp"
+            android:paddingEnd="8dp"
+            android:paddingBottom="4dp"
+            android:textColor="@android:color/white"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="#1" />
+
+        <TextView
+            android:id="@+id/scholarshipName"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:textColor="@android:color/black"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/scholarshipRank"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="Central Sector Scholarship Scheme" />
+
+        <TextView
+            android:id="@+id/scholarshipMinistry"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="@+id/scholarshipName"
+            app:layout_constraintTop_toBottomOf="@+id/scholarshipName"
+            tools:text="Ministry of Education" />
+
+        <TextView
+            android:id="@+id/scholarshipDescription"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:maxLines="2"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="@+id/scholarshipName"
+            app:layout_constraintTop_toBottomOf="@+id/scholarshipMinistry"
+            tools:text="Merit-based scholarship for students from government employee families" />
+
+        <TextView
+            android:id="@+id/scholarshipAmount"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:drawableStart="@drawable/ic_rupee"
+            android:drawablePadding="8dp"
+            android:gravity="center_vertical"
+            android:textColor="#16A34A"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="@+id/scholarshipName"
+            app:layout_constraintTop_toBottomOf="@+id/scholarshipDescription"
+            tools:text="12,000 - 20,000 per year" />
+
+        <TextView
+            android:id="@+id/scholarshipDeadline"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:drawableStart="@drawable/ic_deadlines"
+            android:drawablePadding="8dp"
+            android:gravity="center_vertical"
+            android:textColor="#F97316"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="@+id/scholarshipName"
+            app:layout_constraintTop_toBottomOf="@+id/scholarshipAmount"
+            tools:text="Deadline: 31/01/2025" />
+
+        <com.google.android.material.chip.ChipGroup
+            android:id="@+id/chipGroup"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="@+id/scholarshipName"
+            app:layout_constraintTop_toBottomOf="@+id/scholarshipDeadline">
+
+            <com.google.android.material.chip.Chip
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Trending"
+                app:chipBackgroundColor="#FFEDD5"
+                app:chipIcon="@drawable/ic_trending_orange" />
+
+            <com.google.android.material.chip.Chip
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Popular"
+                app:chipBackgroundColor="#DBEAFE"
+                app:chipIcon="@drawable/ic_popular" />
+
+        </com.google.android.material.chip.ChipGroup>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</com.google.android.material.card.MaterialCardView>
